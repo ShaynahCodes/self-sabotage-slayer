@@ -70,7 +70,7 @@
         // --- UPGRADE DEFINITIONS ---
         const allUpgrades = [
             { id: 'ironMind', name: 'Iron Mind', icon: 'ph-shield', color: 'text-blue-400', desc: '+20% Max Mental Equity', effect: 'Increases your Max Mental Equity (HP) by 20%.' },
-            { id: 'sniperVision', name: 'Sniper Vision', icon: 'ph-target', color: 'text-gold', desc: 'SNIPE: 30% → 40% success', effect: 'Increases the success rate of SNIPE from 30% to 40%.' },
+            { id: 'sniperVision', name: 'Sniper Vision', icon: 'ph-target', color: 'text-gold', desc: 'SNIPE: 50% → 60% success', effect: 'Increases the success rate of SNIPE from 50% to 60%.' },
             { id: 'boxBreathing', name: 'Box Breathing', icon: 'ph-wind', color: 'text-emerald-400', desc: 'RESET: +5 extra heal', effect: 'RESET heals for +5 extra HP every time you use it.' },
             { id: 'tightStops', name: 'Tight Stops', icon: 'ph-prohibit', color: 'text-cyan-400', desc: 'Dodge: 5% → 10%', effect: 'Increases your chance to DODGE an attack from 5% to 10%.' },
             { id: 'diamondHands', name: 'Diamond Hands', icon: 'ph-diamond', color: 'text-purple-400', desc: '2x Damage below 25 HP', effect: 'If your Mental Equity drops below 25 HP, all attacks deal Double Damage.' },
@@ -1140,9 +1140,9 @@
                 }
                 else if (type === 'journal') {
                     const market = getMarketCondition();
-                    // Base success: 30% (threshold 0.7), Sniper Vision: 40% (threshold 0.6)
+                    // Base success: 50% (threshold 0.5), Sniper Vision: 60% (threshold 0.4)
                     // Chop Market: Snipe accuracy drops to 10% (threshold 0.9)
-                    let baseThreshold = gameState.upgrades.sniperVision ? 0.6 : 0.7;
+                    let baseThreshold = gameState.upgrades.sniperVision ? 0.4 : 0.5;
                     const successThreshold = (market.effect === "chop") ? 0.9 : baseThreshold;
                     const roll = Math.random();
                     
