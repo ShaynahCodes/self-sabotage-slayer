@@ -969,8 +969,8 @@
                         textClass = 'text-emerald-200'; // Green text for heal
                         break;
                     case 'charge': 
-                        // Use Phosphor Crosshair for Charge (Wait) - WITH text-xs
-                        iconHTML = '<i class="ph-bold ph-crosshair text-xs"></i>'; 
+                        // Use Phosphor Hourglass for Charge (Wait) - WITH text-xs
+                        iconHTML = '<i class="ph-bold ph-hourglass-medium text-xs"></i>'; 
                         colorClass = 'text-cyan-400'; 
                         textClass = 'text-cyan-200'; // Cyan text for charge
                         break;
