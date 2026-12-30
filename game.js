@@ -971,7 +971,7 @@
                     case 'charge': 
                         // Use Phosphor Hourglass for Charge (Wait) - WITH text-xs
                         iconHTML = '<i class="ph-bold ph-hourglass-medium text-xs"></i>'; 
-                        colorClass = 'text-cyan-400'; 
+                        colorClass = 'text-cyan'; 
                         textClass = 'text-cyan-200'; // Cyan text for charge
                         break;
                     case 'warning': 
