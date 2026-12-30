@@ -777,8 +777,8 @@
             } else {
                 execBtn.classList.remove('btn-glow-anim');
                 jrnlBtn.classList.remove('btn-glow-anim');
-                if (execSub) { execSub.innerText = "Reliable attack."; execSub.classList.remove('text-cyan'); execSub.classList.add('text-slate-500'); }
-                if (jrnlSub) { jrnlSub.innerText = "Weak or powerful hit."; jrnlSub.classList.remove('text-cyan'); jrnlSub.classList.add('text-slate-500'); }
+                if (execSub) { execSub.innerText = "Bread and butter attack."; execSub.classList.remove('text-cyan'); execSub.classList.add('text-slate-500'); }
+                if (jrnlSub) { jrnlSub.innerText = "Big hit or miss."; jrnlSub.classList.remove('text-cyan'); jrnlSub.classList.add('text-slate-500'); }
             }
 
             // Cooldown Logic
@@ -795,7 +795,7 @@
                 if(gameState.isPlayerTurn) breatheBtn.disabled = false;
                 breatheBtn.classList.remove('btn-cooldown');
                 breatheText.innerText = "RESET";
-                breatheSub.innerText = "Restore health.";
+                breatheSub.innerText = "Clear your head.";
             }
 
             if (gameState.player.waitCooldown > 0) {
@@ -808,7 +808,7 @@
                 if(gameState.isPlayerTurn) waitBtn.disabled = false; 
                 waitBtn.classList.remove('btn-cooldown'); 
                 waitText.innerText = "WAIT";
-                waitSub.innerText = "Next hit does 2x.";
+                waitSub.innerText = "Next attack 2x.";
             }
         }
 

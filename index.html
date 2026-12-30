@@ -54,7 +54,7 @@
         }
     </script>
 
-    <link rel="stylesheet" href="style.css?v=20261230-title">
+    <link rel="stylesheet" href="style.css?v=20261230-hero">
 </head>
 <body class="w-full h-full flex items-center justify-center font-sans antialiased text-slate-300 select-none">
 
@@ -178,7 +178,7 @@
                         <span class="font-display font-bold text-slate-200 tracking-wide text-sm">EXECUTE</span>
                         <i class="ph ph-sword text-blue-400 text-lg"></i>
                     </div>
-                    <span class="text-[10px] text-slate-500 truncate" id="btn-execute-sub">Reliable attack.</span>
+                    <span class="text-[10px] text-slate-500 truncate" id="btn-execute-sub">Bread and butter attack.</span>
                 </button>
 
                 <button onclick="playerAction('breathe')" id="btn-breathe" class="glass-btn p-3 rounded-xl flex flex-col gap-1 text-left group disabled:opacity-50 disabled:cursor-not-allowed">
@@ -186,7 +186,7 @@
                         <span class="font-display font-bold text-slate-200 tracking-wide text-sm" id="btn-breathe-text">RESET</span>
                         <i class="ph ph-heartbeat text-emerald-400 text-lg"></i>
                     </div>
-                    <span class="text-[10px] text-slate-500 truncate" id="btn-breathe-sub">Restore health.</span>
+                    <span class="text-[10px] text-slate-500 truncate" id="btn-breathe-sub">Clear your head.</span>
                 </button>
 
                 <button onclick="playerAction('wait')" id="btn-wait" class="glass-btn p-3 rounded-xl flex flex-col gap-1 text-left group disabled:opacity-50 disabled:cursor-not-allowed transition-all">
@@ -194,7 +194,7 @@
                         <span class="font-display font-bold text-slate-200 tracking-wide text-sm" id="btn-wait-text">WAIT</span>
                         <i class="ph ph-crosshair text-cyan-400 text-lg"></i>
                     </div>
-                    <span class="text-[10px] text-slate-500 truncate" id="btn-wait-sub">Next hit does 2x.</span>
+                    <span class="text-[10px] text-slate-500 truncate" id="btn-wait-sub">Next attack 2x.</span>
                 </button>
 
                 <button onclick="playerAction('journal')" id="btn-journal" class="glass-btn p-3 rounded-xl flex flex-col gap-1 text-left group disabled:opacity-50 disabled:cursor-not-allowed transition-all">
@@ -202,7 +202,7 @@
                         <span class="font-display font-bold text-slate-200 tracking-wide text-sm">SNIPE</span>
                         <i class="ph ph-lightning text-gold text-lg"></i>
                     </div>
-                    <span class="text-[10px] text-slate-500 truncate" id="btn-journal-sub">Weak or powerful hit.</span>
+                    <span class="text-[10px] text-slate-500 truncate" id="btn-journal-sub">Big hit or miss.</span>
                 </button>
 
             </div>
@@ -252,7 +252,7 @@
         <div class="ts animate__animated animate__fadeIn">
             <svg class="ts-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8.5 13.5Q17 12.8 24 8.5Q31 12.8 39.5 13.5V21.5C39.5 31 32.5 38.5 24 42.5C15.5 38.5 8.5 31 8.5 21.5Z" fill="#FFF8F3" stroke="#1A1413" stroke-width="2.2" stroke-linejoin="round"/><path d="M12 16Q18.5 15.4 24 12.2Q29.5 15.4 36 16V21.5C36 29.4 30.5 35.2 24 38.6C17.5 35.2 12 29.4 12 21.5Z" fill="#F9E6CE"/><path d="M24 2.8L27.3 7.6V27.5H20.7V7.6Z" fill="#6FE0A8" stroke="#1A1413" stroke-width="2.2" stroke-linejoin="round"/><path d="M24 4.9L21.8 8V26.5H24Z" fill="#C2F4D9"/><rect x="21.9" y="31" width="4.2" height="8" rx="1" fill="#EF6F6C" stroke="#1A1413" stroke-width="2.2" stroke-linejoin="round"/><path d="M22 35H26" stroke="#1A1413" stroke-width="1.4"/><circle cx="24" cy="42.4" r="2.9" fill="#E8C547" stroke="#1A1413" stroke-width="2.2" stroke-linejoin="round"/><rect x="14.8" y="26.6" width="18.4" height="4.6" rx="2.3" fill="#E8C547" stroke="#1A1413" stroke-width="2.2" stroke-linejoin="round"/><circle cx="24" cy="28.9" r="3.2" fill="#EF6F6C" stroke="#1A1413" stroke-width="2.2" stroke-linejoin="round"/></svg>
             <h1>SELF SABOTAGE<br>SLAYER</h1>
-            <p class="ts-tag">Conquer the psychological enemies lurking behind your trades. Defeat all 11 before your <b>Mental Equity</b> runs out.</p>
+            <p class="ts-tag">Conquer the psychological enemies lurking behind your trades.</p>
             <div class="ts-bosses" role="img" aria-label="The 11 bosses"><i class="ph ph-armchair" style="color:#60a5fa"></i><i class="ph ph-lock-key" style="color:#a8a29e"></i><i class="ph ph-ghost" style="color:#818cf8"></i><i class="ph ph-scroll" style="color:#fb923c"></i><i class="ph ph-lightning" style="color:#f87171"></i><i class="ph ph-heart-break" style="color:#f472b6"></i><i class="ph ph-cloud-fog" style="color:#9ca3af"></i><i class="ph ph-wave-sine" style="color:#2dd4bf"></i><i class="ph ph-hand-coins" style="color:#facc15"></i><i class="ph ph-crown" style="color:#c084fc"></i><i class="ph ph-crosshair" style="color:#f87171"></i></div>
 
             <div class="ts-tabs">
@@ -267,12 +267,12 @@
                     <div class="ts-move"><i class="ph ph-lightning" style="color:#fbbf24"></i><b>SNIPE:</b><span>High risk, high reward. Big hit or miss.</span></div>
                 </div>
                 <div id="ts-how" class="ts-panel">
+                    <div class="ts-rule"><i class="ph ph-crown" style="color:#c084fc"></i><span>Defeat all 11 bosses before your <b>Mental Equity</b> runs out.</span></div>
                     <div class="ts-rule"><span class="sss-bar bg-emerald-500" style="background:#10b981"></span><span><b>Mental Equity</b> = your health. Keep it above zero.</span></div>
                     <div class="ts-rule"><span class="sss-bar" style="background:#6366f1"></span><span><b>Resistance</b> = boss health. Bring it to zero.</span></div>
                     <div class="ts-rule"><span class="sss-bar sss-bar-split"></span><span>Choose a move, then the boss takes a turn.</span></div>
                 </div>
             </div>
-            <p class="ts-note">You'll also have three special tools. Tips will help you through your first fight.</p>
             <button type="button" onclick="startGame()" class="ts-go">START GAME</button>
         </div>
     </div>
@@ -286,7 +286,7 @@
         });
     </script>
 
-    <script src="game.js?v=20261230"></script>
+    <script src="game.js?v=20261230-btn"></script>
 </body>
 </html>
 
