@@ -778,7 +778,7 @@
                 execBtn.classList.remove('btn-glow-anim');
                 jrnlBtn.classList.remove('btn-glow-anim');
                 if (execSub) { execSub.innerText = "Bread and butter attack."; execSub.classList.remove('text-cyan'); execSub.classList.add('text-slate-500'); }
-                if (jrnlSub) { jrnlSub.innerText = "Big hit or miss."; jrnlSub.classList.remove('text-cyan'); jrnlSub.classList.add('text-slate-500'); }
+                if (jrnlSub) { jrnlSub.innerText = "High risk, high reward."; jrnlSub.classList.remove('text-cyan'); jrnlSub.classList.add('text-slate-500'); }
             }
 
             // Cooldown Logic
