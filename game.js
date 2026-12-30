@@ -46,9 +46,9 @@
                 "Patience is an edge.", "Sitting on hands. Waiting.", "Ignoring the noise. Focusing."
             ],
             auditHit: [
-                "Insight Found! CRITICAL.", "Pattern recognized!", "Lightbulb moment!",
-                "Data connection made!", "Lesson learned instantly."
-            ],
+        "Pattern recognized!", "One shot, one kill.", "Entry so clean it looks fake.",
+        "You ate and left no crumbs.", "Bullseye. Screenshot that."
+    ],
             auditMiss: [
                 "You got the bag and fumbled it.", "Started from the bottom... still there.", "Weak analysis.",
                 "It was all a dream.", "Don't go chasing waterfalls.", "Swing and a miss."
