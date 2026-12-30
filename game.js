@@ -659,9 +659,20 @@
             loadLevel();
         }
 
+        // Last message shown from each list, so the same one never appears twice in a row
+        const lastShown = new Map();
+
+        function pickFresh(list) {
+            const options = list.filter(item => item !== lastShown.get(list));
+            const pool = options.length ? options : list;
+            return pool[Math.floor(Math.random() * pool.length)];
+        }
+
         function getRandomText(key) {
             const arr = flavorText[key];
-            return arr[Math.floor(Math.random() * arr.length)];
+            const text = pickFresh(arr);
+            lastShown.set(arr, text);
+            return text;
         }
 
         function loadLevel() {
@@ -1225,7 +1236,7 @@
                 return;
             }
 
-            const atk = boss.attacks[Math.floor(Math.random() * boss.attacks.length)];
+            const atk = pickFresh(boss.attacks);
             let dmg = atk.dmg;
 
             // Player Dodge: Base 5%, Tight Stops: 10%
@@ -1268,6 +1279,7 @@
                 setTimeout(()=> shakeWrapper.classList.remove('shake'), 400);
                 
                 floatText(`-${damagePct}%`, 'playerDmg');
+                lastShown.set(boss.attacks, atk);
                 log(`${atk.text} <span class="text-red-500 ml-1">[-${damagePct}%]</span>`, 'damage');
             }
 
